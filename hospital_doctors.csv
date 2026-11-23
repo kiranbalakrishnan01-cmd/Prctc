@@ -1,0 +1,16 @@
+doctor_id,doctor_name,specialization,branch_city,joining_date,email,consultation_fee
+1,Dr. Ananya Sharma,Cardiology,Mumbai,2015-03-12,ananya.sharma@healthplus.com,1200.0
+2,Dr. Rohan Mehta,Cardiology,Delhi,2017-06-23,rohan.mehta@healthplus.com,1500.0
+3,Dr. Kavya Nair,Neurology,Bangalore,2013-01-15,kavya.nair@healthplus.com,1800.0
+4,Dr. Arjun Reddy,Neurology,Hyderabad,2019-09-05,arjun.reddy@healthplus.com,1600.0
+5,Dr. Priya Iyer,Orthopedics,Chennai,2016-11-30,priya.iyer@healthplus.com,1000.0
+6,Dr. Vikram Singh,Orthopedics,Delhi,2020-02-18,vikram.singh@healthplus.com,1100.0
+7,Dr. Meera Joshi,Pediatrics,Pune,2014-07-22,meera.joshi@healthplus.com,800.0
+8,Dr. Aditya Kapoor,Pediatrics,Mumbai,2018-04-10,aditya.kapoor@healthplus.com,900.0
+9,Dr. Sneha Rao,Dermatology,Bangalore,2021-01-25,sneha.rao@healthplus.com,700.0
+10,Dr. Karan Malhotra,Dermatology,Chennai,2016-08-14,karan.malhotra@healthplus.com,750.0
+11,Dr. Divya Menon,ENT,Kochi,2015-12-01,divya.menon@healthplus.com,850.0
+12,Dr. Nikhil Bhatt,ENT,Ahmedabad,2019-05-19,nikhil.bhatt@healthplus.com,950.0
+13,Dr. Ritu Desai,General Medicine,Mumbai,2012-10-08,ritu.desai@healthplus.com,600.0
+14,Dr. Sameer Khan,General Medicine,Delhi,2017-03-27,sameer.khan@healthplus.com,650.0
+15,Dr. Pooja Verma,Cardiology,Pune,2020-06-15,pooja.verma@healthplus.com,1400.0

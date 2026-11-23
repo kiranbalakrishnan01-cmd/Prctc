@@ -1,0 +1,61 @@
+appointment_id,patient_name,doctor_id,appointment_date,appointment_time,department,status,fee_charged
+1,Rahul Verma,1,2026-01-05,09:30:00,Cardiology,Completed,1200.0
+2,Rahul Verma,1,2026-02-10,10:00:00,Cardiology,Completed,1200.0
+3,Rahul Verma,1,2026-04-02,09:15:00,Cardiology,Completed,1200.0
+4,Rahul Verma,1,2026-06-15,11:00:00,Cardiology,Completed,1200.0
+5,Sonal Gupta,3,2026-01-12,09:00:00,Neurology,Completed,1800.0
+6,Sonal Gupta,3,2026-03-20,10:30:00,Neurology,Completed,1800.0
+7,Sonal Gupta,3,2026-05-18,09:45:00,Neurology,Completed,1800.0
+8,Amit Trivedi,5,2026-01-20,11:15:00,Orthopedics,Completed,1000.0
+9,Amit Trivedi,5,2026-02-25,11:30:00,Orthopedics,Completed,1000.0
+10,Amit Trivedi,5,2026-05-30,11:00:00,Orthopedics,Completed,1000.0
+11,Neha Kulkarni,7,2026-01-08,08:30:00,Pediatrics,Completed,800.0
+12,Neha Kulkarni,7,2026-02-14,08:45:00,Pediatrics,Completed,800.0
+13,Neha Kulkarni,7,2026-03-21,08:30:00,Pediatrics,Completed,800.0
+14,Neha Kulkarni,7,2026-04-28,09:00:00,Pediatrics,Completed,800.0
+15,Suresh Pillai,9,2026-01-15,10:00:00,Dermatology,Completed,700.0
+16,Suresh Pillai,9,2026-04-10,10:15:00,Dermatology,Completed,700.0
+17,Anjali Bose,11,2026-02-02,12:00:00,ENT,Completed,850.0
+18,Anjali Bose,11,2026-03-15,12:15:00,ENT,Completed,850.0
+19,Anjali Bose,11,2026-06-01,12:00:00,ENT,Completed,850.0
+20,Manoj Tiwari,13,2026-01-03,09:00:00,General Medicine,Completed,600.0
+21,Manoj Tiwari,13,2026-01-25,09:15:00,General Medicine,Completed,600.0
+22,Manoj Tiwari,13,2026-02-19,09:00:00,General Medicine,Completed,600.0
+23,Manoj Tiwari,13,2026-03-30,09:30:00,General Medicine,Completed,600.0
+24,Kirti Chawla,2,2026-02-05,10:00:00,Cardiology,Completed,1500.0
+25,Kirti Chawla,2,2026-04-15,10:30:00,Cardiology,Completed,1500.0
+26,Deepak Suri,4,2026-01-28,11:00:00,Neurology,Completed,1600.0
+27,Deepak Suri,4,2026-03-08,11:15:00,Neurology,Completed,1600.0
+28,Deepak Suri,4,2026-05-22,11:00:00,Neurology,Completed,1600.0
+29,Lata Menon,6,2026-02-11,14:00:00,Orthopedics,Completed,1100.0
+30,Lata Menon,6,2026-04-19,14:30:00,Orthopedics,Completed,1100.0
+31,Rajesh Kumar,8,2026-01-10,09:00:00,Pediatrics,Completed,900.0
+32,Swati Agarwal,10,2026-01-22,10:00:00,Dermatology,Completed,750.0
+33,Farhan Ali,12,2026-02-08,11:00:00,ENT,Cancelled,0.0
+34,Geeta Pillai,14,2026-02-17,09:30:00,General Medicine,Completed,650.0
+35,Harish Chandra,15,2026-03-01,10:00:00,Cardiology,Completed,1400.0
+36,Ismail Sheikh,8,2026-03-12,09:15:00,Pediatrics,No-Show,0.0
+37,Jyoti Rane,10,2026-03-25,10:30:00,Dermatology,Completed,750.0
+38,Kunal Oberoi,12,2026-04-05,11:30:00,ENT,Completed,950.0
+39,Leela Krishnan,14,2026-04-20,09:45:00,General Medicine,Completed,650.0
+40,Mahesh Babu,15,2026-05-02,10:15:00,Cardiology,Cancelled,0.0
+41,Nandini Rao,1,2026-05-10,09:00:00,Cardiology,Completed,1200.0
+42,Om Prakash,3,2026-05-15,09:30:00,Neurology,Completed,1800.0
+43,Pallavi Shah,5,2026-05-20,11:15:00,Orthopedics,No-Show,0.0
+44,Qasim Sheikh,7,2026-05-25,08:30:00,Pediatrics,Completed,800.0
+45,Radha Krishnan,9,2026-06-02,10:00:00,Dermatology,Completed,700.0
+46,Sanjay Dutt,11,2026-06-05,12:00:00,ENT,Completed,850.0
+47,Tara Singh,13,2026-06-08,09:00:00,General Medicine,Completed,600.0
+48,Uday Shankar,2,2026-06-10,10:00:00,Cardiology,Completed,1500.0
+49,Varun Dhawan,4,2026-06-12,11:00:00,Neurology,Cancelled,0.0
+50,Waseem Khan,6,2026-06-18,14:00:00,Orthopedics,Completed,1100.0
+51,Xena Fernandes,8,2026-01-30,09:00:00,Pediatrics,Completed,900.0
+52,Yusuf Ansari,10,2026-02-14,10:00:00,Dermatology,Completed,750.0
+53,Zoya Akhtar,12,2026-03-18,11:00:00,ENT,Completed,950.0
+54,Anil Kapoor,14,2026-05-05,09:30:00,General Medicine,No-Show,0.0
+55,Bina Roy,15,2026-06-20,10:00:00,Cardiology,Completed,1400.0
+56,Chetan Bhagat,2,2026-01-18,10:15:00,Cardiology,Completed,1500.0
+57,Divya Kapoor,4,2026-02-22,11:15:00,Neurology,Completed,1600.0
+58,Esha Gupta,6,2026-03-27,14:15:00,Orthopedics,Completed,1100.0
+59,Faisal Khan,9,2026-04-30,10:30:00,Dermatology,Cancelled,0.0
+60,Gaurav Sethi,1,2026-05-08,09:45:00,Cardiology,Completed,1200.0
