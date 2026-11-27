@@ -1,0 +1,101 @@
+shipment_id,customer_id,partner_id,shipment_date,pickup_city,delivery_city,shipment_category,weight_kg,shipping_charge,expected_delivery_date,actual_delivery_date,shipment_status
+1001,129,210,2025-03-22,Thiruvananthapuram,Pune,Electronics,4.67,296.62,2025-03-24,,In Transit
+1002,118,203,2025-09-29,Coimbatore,Thrissur,Furniture,26.48,2022.86,2025-10-05,,Pending
+1003,123,205,2026-02-13,Mumbai,Hyderabad,Documents,8.83,342.97,2026-02-20,2026-02-20,Delivered
+1004,101,210,2026-07-22,Mysuru,Delhi,Documents,8.17,729.79,2026-07-25,2026-07-23,Delivered
+1005,128,206,2025-03-14,Thrissur,Pune,Electronics,25.37,2231.11,2025-03-20,2025-03-22,Delivered
+1006,119,208,2025-09-06,Thrissur,Thiruvananthapuram,Documents,23.13,1301.24,2025-09-11,,Pending
+1007,114,208,2025-02-25,Delhi,Thiruvananthapuram,Documents,14.21,786.64,2025-03-04,,In Transit
+1008,128,202,2025-09-12,Coimbatore,Kozhikode,Clothing,16.3,1425.75,2025-09-15,2025-09-15,Delivered
+1009,103,208,2026-07-18,Kochi,Kozhikode,Electronics,5.99,384.19,2026-07-20,2026-07-25,Delivered
+1010,107,207,2025-03-02,Bengaluru,Mumbai,Clothing,14.92,1379.19,2025-03-05,2025-03-10,Delivered
+1011,126,209,2026-11-09,Thrissur,Kochi,Furniture,25.8,997.36,2026-11-16,2026-11-15,Delivered
+1012,111,201,2025-02-21,Mumbai,Kozhikode,Documents,33.64,1339.1,2025-02-27,2025-03-02,Delivered
+1013,106,202,2026-09-02,Thrissur,Hyderabad,Documents,32.97,2280.88,2026-09-04,,In Transit
+1014,119,210,2025-02-10,Pune,Mumbai,Clothing,32.73,1546.67,2025-02-16,2025-02-18,Delivered
+1015,123,206,2025-09-02,Bengaluru,Mumbai,Clothing,32.53,2964.92,2025-09-06,2025-09-08,Delivered
+1016,101,208,2026-09-29,Thiruvananthapuram,Pune,Electronics,17.8,764.46,2026-10-05,,Cancelled
+1017,112,202,2025-09-08,Mumbai,Bengaluru,Furniture,34.44,2873.19,2025-09-12,2025-09-12,Delivered
+1018,117,201,2026-11-15,Kozhikode,Chennai,Documents,31.16,2478.62,2026-11-21,2026-11-23,Delivered
+1019,105,205,2025-10-16,Delhi,Mysuru,Clothing,17.79,890.7,2025-10-22,2025-10-22,Delivered
+1020,130,201,2025-04-05,Kochi,Coimbatore,Electronics,22.37,1134.55,2025-04-12,2025-04-12,Delivered
+1021,124,208,2026-07-19,Thiruvananthapuram,Thrissur,Furniture,1.45,82.87,2026-07-26,2026-07-24,Delivered
+1022,118,203,2026-03-17,Kochi,Coimbatore,Electronics,23.94,1795.88,2026-03-20,2026-03-20,Delivered
+1023,112,209,2026-02-21,Thrissur,Kozhikode,Electronics,30.87,1126.36,2026-02-27,,In Transit
+1024,124,206,2026-02-26,Thrissur,Chennai,Electronics,27.6,1145.01,2026-03-05,,Pending
+1025,128,201,2026-04-27,Chennai,Bengaluru,Electronics,7.96,593.83,2026-04-30,2026-05-03,Delivered
+1026,113,206,2025-10-13,Bengaluru,Coimbatore,Medical Supplies,17.93,1358.58,2025-10-15,,Cancelled
+1027,127,209,2025-12-06,Kozhikode,Delhi,Clothing,1.53,108.32,2025-12-08,2025-12-13,Delivered
+1028,112,206,2026-03-23,Thiruvananthapuram,Hyderabad,Furniture,6.81,256.49,2026-03-29,,Cancelled
+1029,114,201,2026-06-17,Mysuru,Delhi,Electronics,12.87,504.48,2026-06-23,,In Transit
+1030,122,206,2026-10-01,Thiruvananthapuram,Chennai,Furniture,10.96,652.16,2026-10-05,,In Transit
+1031,113,205,2026-07-22,Coimbatore,Mysuru,Medical Supplies,31.62,2274.45,2026-07-25,2026-07-27,Delivered
+1032,110,207,2026-07-16,Pune,Delhi,Medical Supplies,11.41,701.8,2026-07-18,2026-07-18,Delivered
+1033,122,204,2026-06-08,Mysuru,Kozhikode,Medical Supplies,3.15,207.67,2026-06-13,,In Transit
+1034,121,210,2025-12-10,Thrissur,Mysuru,Clothing,8.02,376.52,2025-12-12,,Pending
+1035,101,201,2025-09-08,Hyderabad,Coimbatore,Medical Supplies,20.23,1579.98,2025-09-13,2025-09-15,Delivered
+1036,113,208,2026-02-14,Thiruvananthapuram,Hyderabad,Electronics,6.32,584.46,2026-02-17,2026-02-19,Delivered
+1037,117,208,2025-02-21,Hyderabad,Kozhikode,Food Items,23.43,2208.83,2025-02-27,2025-03-02,Delivered
+1038,120,206,2026-03-30,Mumbai,Coimbatore,Furniture,15.72,700.32,2026-04-05,,Pending
+1039,128,208,2026-04-06,Delhi,Bengaluru,Furniture,17.06,841.99,2026-04-10,,In Transit
+1040,115,202,2025-10-20,Mumbai,Thiruvananthapuram,Electronics,5.45,316.0,2025-10-23,2025-10-23,Delivered
+1041,105,204,2025-03-07,Coimbatore,Kochi,Electronics,29.18,1703.2,2025-03-12,2025-03-13,Delivered
+1042,125,210,2025-01-21,Chennai,Bengaluru,Food Items,29.9,2756.95,2025-01-27,2025-01-25,Delivered
+1043,114,209,2026-07-14,Hyderabad,Thrissur,Clothing,15.37,564.72,2026-07-20,,Pending
+1044,111,207,2025-06-19,Pune,Mumbai,Documents,31.76,2239.51,2025-06-24,,Pending
+1045,122,201,2025-03-27,Kozhikode,Kochi,Clothing,13.39,638.7,2025-04-03,2025-04-06,Delivered
+1046,111,206,2026-01-24,Coimbatore,Bengaluru,Documents,16.57,1324.63,2026-01-28,,In Transit
+1047,102,206,2025-08-18,Kochi,Thiruvananthapuram,Electronics,7.14,258.63,2025-08-25,2025-08-30,Delivered
+1048,105,204,2025-05-10,Pune,Thrissur,Food Items,24.54,1988.08,2025-05-15,,In Transit
+1049,106,210,2026-09-14,Kozhikode,Chennai,Documents,20.34,1845.51,2026-09-21,,In Transit
+1050,119,207,2026-02-11,Delhi,Thrissur,Documents,24.46,1298.7,2026-02-18,2026-02-19,Delivered
+1051,122,210,2025-05-04,Chennai,Pune,Food Items,23.22,908.77,2025-05-10,,In Transit
+1052,121,206,2025-01-13,Thiruvananthapuram,Hyderabad,Clothing,22.32,1891.0,2025-01-18,,Pending
+1053,123,203,2026-03-22,Delhi,Bengaluru,Furniture,28.33,1906.34,2026-03-25,,In Transit
+1054,116,208,2026-03-23,Thrissur,Thiruvananthapuram,Clothing,30.88,1532.63,2026-03-30,2026-03-30,Delivered
+1055,115,210,2026-09-17,Chennai,Kozhikode,Food Items,7.58,628.15,2026-09-24,2026-09-22,Delivered
+1056,111,205,2026-09-03,Mumbai,Kochi,Furniture,33.19,1332.14,2026-09-10,,Pending
+1057,124,207,2026-05-16,Mysuru,Hyderabad,Medical Supplies,24.97,1545.41,2026-05-22,,In Transit
+1058,101,202,2025-10-29,Delhi,Pune,Clothing,16.67,1114.48,2025-11-01,2025-11-01,Delivered
+1059,114,209,2025-12-05,Bengaluru,Chennai,Clothing,8.22,643.44,2025-12-09,,In Transit
+1060,111,202,2026-07-03,Hyderabad,Bengaluru,Medical Supplies,20.72,1670.29,2026-07-10,2026-07-10,Delivered
+1061,120,205,2025-04-13,Bengaluru,Kochi,Medical Supplies,18.79,966.91,2025-04-16,2025-04-16,Delivered
+1062,102,209,2025-10-27,Delhi,Hyderabad,Documents,30.57,2122.9,2025-11-03,,Cancelled
+1063,116,208,2026-03-28,Hyderabad,Thiruvananthapuram,Documents,14.14,557.75,2026-04-01,2026-03-30,Delivered
+1064,121,201,2025-06-05,Bengaluru,Thiruvananthapuram,Electronics,4.32,349.34,2025-06-08,,Pending
+1065,120,210,2026-09-26,Coimbatore,Mumbai,Food Items,10.55,741.79,2026-09-29,,In Transit
+1066,114,205,2026-08-06,Thiruvananthapuram,Bengaluru,Medical Supplies,7.54,562.68,2026-08-12,2026-08-17,Delivered
+1067,106,204,2025-06-27,Hyderabad,Delhi,Food Items,10.34,505.51,2025-07-03,2025-07-01,Delivered
+1068,123,205,2026-04-10,Bengaluru,Mysuru,Furniture,23.21,2112.58,2026-04-12,,In Transit
+1069,114,202,2026-07-12,Kozhikode,Thiruvananthapuram,Documents,5.97,319.14,2026-07-15,2026-07-18,Delivered
+1070,124,210,2025-10-23,Mysuru,Coimbatore,Clothing,17.62,1138.74,2025-10-28,2025-10-30,Delivered
+1071,103,210,2025-02-10,Pune,Bengaluru,Documents,3.38,313.38,2025-02-15,,In Transit
+1072,127,210,2026-08-25,Delhi,Bengaluru,Furniture,1.6,128.6,2026-08-27,,Cancelled
+1073,116,209,2026-10-30,Kozhikode,Delhi,Food Items,22.29,1437.78,2026-11-04,,Pending
+1074,103,208,2025-12-23,Kozhikode,Coimbatore,Food Items,24.34,1272.81,2025-12-28,2025-12-30,Delivered
+1075,113,209,2025-02-07,Thiruvananthapuram,Hyderabad,Furniture,28.91,1013.85,2025-02-12,2025-02-12,Delivered
+1076,128,209,2026-04-19,Pune,Hyderabad,Medical Supplies,15.58,593.55,2026-04-24,2026-04-25,Delivered
+1077,109,209,2025-05-15,Thiruvananthapuram,Kochi,Medical Supplies,21.39,1055.76,2025-05-19,2025-05-21,Delivered
+1078,106,205,2026-07-19,Thiruvananthapuram,Mumbai,Documents,22.74,1005.98,2026-07-21,2026-07-20,Delivered
+1079,130,205,2026-06-06,Hyderabad,Thrissur,Food Items,19.38,1124.33,2026-06-13,2026-06-16,Delivered
+1080,130,210,2026-06-05,Thiruvananthapuram,Chennai,Food Items,12.03,989.62,2026-06-12,,Pending
+1081,109,201,2025-10-17,Delhi,Hyderabad,Electronics,15.74,1008.31,2025-10-24,2025-10-25,Delivered
+1082,111,209,2026-07-11,Thrissur,Bengaluru,Furniture,13.53,1168.46,2026-07-16,2026-07-16,Delivered
+1083,114,201,2025-11-22,Coimbatore,Hyderabad,Medical Supplies,27.78,2059.09,2025-11-29,2025-12-02,Delivered
+1084,105,208,2025-02-07,Thiruvananthapuram,Mumbai,Documents,18.5,1154.69,2025-02-10,2025-02-11,Delivered
+1085,124,203,2026-02-24,Thiruvananthapuram,Mumbai,Clothing,11.98,917.22,2026-03-03,,Cancelled
+1086,121,202,2025-12-03,Coimbatore,Chennai,Medical Supplies,25.21,2031.02,2025-12-10,,Pending
+1087,128,209,2025-02-06,Bengaluru,Thrissur,Medical Supplies,3.35,313.9,2025-02-12,2025-02-13,Delivered
+1088,125,202,2026-03-31,Kochi,Thiruvananthapuram,Clothing,27.91,1468.12,2026-04-03,,In Transit
+1089,112,207,2025-05-30,Kozhikode,Thrissur,Electronics,2.95,257.39,2025-06-02,2025-06-03,Delivered
+1090,120,204,2026-05-25,Bengaluru,Mumbai,Clothing,23.41,2081.96,2026-05-31,2026-06-01,Delivered
+1091,115,205,2026-07-14,Pune,Bengaluru,Medical Supplies,33.68,2573.79,2026-07-17,2026-07-22,Delivered
+1092,115,205,2025-07-23,Thiruvananthapuram,Bengaluru,Food Items,20.1,1396.72,2025-07-28,,Pending
+1093,123,205,2025-01-23,Delhi,Kochi,Furniture,26.13,2220.27,2025-01-30,2025-01-28,Delivered
+1094,129,205,2025-08-24,Thrissur,Mysuru,Electronics,21.81,1650.27,2025-08-30,,Pending
+1095,124,203,2026-10-06,Delhi,Kochi,Clothing,27.64,1022.73,2026-10-08,,Pending
+1096,112,203,2025-04-03,Thrissur,Kozhikode,Furniture,30.7,1748.41,2025-04-07,2025-04-07,Delivered
+1097,117,205,2025-06-18,Hyderabad,Bengaluru,Medical Supplies,30.49,2538.41,2025-06-22,,Pending
+1098,115,202,2025-05-25,Mysuru,Delhi,Food Items,33.86,2819.7,2025-05-28,,Pending
+1099,112,202,2026-02-09,Chennai,Mysuru,Medical Supplies,23.6,1653.74,2026-02-11,2026-02-10,Delivered
+1100,127,206,2025-04-21,Mumbai,Chennai,Furniture,7.9,306.46,2025-04-28,2025-04-26,Delivered

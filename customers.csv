@@ -1,0 +1,31 @@
+customer_id,customer_name,city,state,customer_type,registration_date
+101,Ananya Menon,Delhi,Delhi,Enterprise,2024-10-08
+102,Nila Sharma,Thrissur,Kerala,Enterprise,2024-04-14
+103,Priya Nair,Delhi,Delhi,Enterprise,2025-03-08
+104,Aarav Nair,Kochi,Kerala,Individual,2024-08-26
+105,Aisha Menon,Mumbai,Maharashtra,Enterprise,2024-07-22
+106,Priya Das,Mysuru,Karnataka,Individual,2025-04-04
+107,Aditya Menon,Pune,Maharashtra,Individual,2025-12-15
+108,Rahul Reddy,Coimbatore,Tamil Nadu,Individual,2024-08-08
+109,Ananya Nair,Chennai,Tamil Nadu,Small Business,2024-04-09
+110,Maya Kumar,Chennai,Tamil Nadu,Small Business,2026-04-06
+111,Neha Rao,Kochi,Kerala,Individual,2026-08-02
+112,Arjun Rao,Coimbatore,Tamil Nadu,Small Business,2026-04-29
+113,Aisha Patel,Delhi,Delhi,Enterprise,2024-07-15
+114,Arjun Menon,Mysuru,Karnataka,Enterprise,2024-08-21
+115,Arjun Iyer,Bengaluru,Karnataka,Individual,2025-01-24
+116,Neha Thomas,Bengaluru,Karnataka,Small Business,2024-06-15
+117,Maya Iyer,Chennai,Tamil Nadu,Enterprise,2024-09-30
+118,Arjun Kumar,Mysuru,Karnataka,Enterprise,2024-06-24
+119,Nila Sharma,Mumbai,Maharashtra,Small Business,2025-01-23
+120,Priya Iyer,Bengaluru,Karnataka,Enterprise,2024-11-28
+121,Nila Menon,Kochi,Kerala,Small Business,2025-02-14
+122,Arjun Iyer,Bengaluru,Karnataka,Enterprise,2026-06-16
+123,Rahul Iyer,Mysuru,Karnataka,Enterprise,2025-05-26
+124,Neha Sharma,Coimbatore,Tamil Nadu,Small Business,2024-05-22
+125,Priya Rao,Thrissur,Kerala,Small Business,2026-02-03
+126,Sara Kumar,Pune,Maharashtra,Small Business,2025-01-05
+127,Rohan Rao,Thrissur,Kerala,Small Business,2024-04-03
+128,Ananya Sharma,Kochi,Kerala,Enterprise,2024-06-12
+129,Sara Kumar,Delhi,Delhi,Individual,2025-01-29
+130,Aisha Pillai,Coimbatore,Tamil Nadu,Enterprise,2024-09-14
